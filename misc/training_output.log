@@ -1,0 +1,45 @@
+/Users/John/Desktop/AI2025/geolocation/geo_env/lib/python3.13/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/Users/John/Desktop/AI2025/geolocation/geo_env/lib/python3.13/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet50_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet50_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loaded config from configs/test_small.yaml
+Random seed set to 42
+Using device: cpu
+Loaded 10 geocells from data/geocells.pkl
+
+Creating data loaders...
+Train batches: 4, Val batches: 1
+
+Creating model...
+Model created: resnet50 with 10 classes on cpu
+Optimizer: adam
+Scheduler: none
+Trainer initialized on cpu
+
+Starting training for 2 epochs...
+Device: cpu
+Train batches: 4, Val batches: 1
+
+Epoch 1 [Train]:   0%|          | 0/4 [00:00<?, ?it/s]/Users/John/Desktop/AI2025/geolocation/geo_env/lib/python3.13/site-packages/torch/utils/data/dataloader.py:692: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  warnings.warn(warn_msg)
+Epoch 1 [Train]:   0%|          | 0/4 [00:01<?, ?it/s, loss=2.2554]Epoch 1 [Train]:  25%|██▌       | 1/4 [00:01<00:03,  1.08s/it, loss=2.2554]Epoch 1 [Train]:  25%|██▌       | 1/4 [00:01<00:03,  1.08s/it, loss=2.3578]Epoch 1 [Train]:  50%|█████     | 2/4 [00:01<00:01,  1.18it/s, loss=2.3578]Epoch 1 [Train]:  50%|█████     | 2/4 [00:02<00:01,  1.18it/s, loss=3.3949]Epoch 1 [Train]:  75%|███████▌  | 3/4 [00:02<00:00,  1.31it/s, loss=3.3949]Epoch 1 [Train]:  75%|███████▌  | 3/4 [00:03<00:00,  1.31it/s, loss=2.9944]Epoch 1 [Train]: 100%|██████████| 4/4 [00:03<00:00,  1.39it/s, loss=2.9944]Epoch 1 [Train]: 100%|██████████| 4/4 [00:03<00:00,  1.30it/s, loss=2.9944]
+Epoch 1 [Val]:   0%|          | 0/1 [00:00<?, ?it/s]Epoch 1 [Val]:   0%|          | 0/1 [00:00<?, ?it/s, loss=17.1292]Epoch 1 [Val]: 100%|██████████| 1/1 [00:00<00:00,  3.94it/s, loss=17.1292]Epoch 1 [Val]: 100%|██████████| 1/1 [00:00<00:00,  3.94it/s, loss=17.1292]
+
+Epoch 1/2 (3.3s)
+Train - Loss: 2.7506, Acc: 6.25%, Median Error: 9243.1km
+Val   - Loss: 17.1292, Acc: 12.50%, Median Error: 3221.2km
+Val Acc@25km: 0.00%, Acc@200km: 0.00%, Acc@750km: 0.00%
+*** New best model! Median error: 3221.2km ***
+Saved best model to checkpoints/best_model.pth
+
+Epoch 2 [Train]:   0%|          | 0/4 [00:00<?, ?it/s]Epoch 2 [Train]:   0%|          | 0/4 [00:00<?, ?it/s, loss=2.7654]Epoch 2 [Train]:  25%|██▌       | 1/4 [00:00<00:01,  1.52it/s, loss=2.7654]Epoch 2 [Train]:  25%|██▌       | 1/4 [00:01<00:01,  1.52it/s, loss=1.8913]Epoch 2 [Train]:  50%|█████     | 2/4 [00:01<00:01,  1.55it/s, loss=1.8913]Epoch 2 [Train]:  50%|█████     | 2/4 [00:01<00:01,  1.55it/s, loss=2.6295]Epoch 2 [Train]:  75%|███████▌  | 3/4 [00:01<00:00,  1.56it/s, loss=2.6295]Epoch 2 [Train]:  75%|███████▌  | 3/4 [00:02<00:00,  1.56it/s, loss=3.0523]Epoch 2 [Train]: 100%|██████████| 4/4 [00:02<00:00,  1.57it/s, loss=3.0523]Epoch 2 [Train]: 100%|██████████| 4/4 [00:02<00:00,  1.56it/s, loss=3.0523]
+Epoch 2 [Val]:   0%|          | 0/1 [00:00<?, ?it/s]Epoch 2 [Val]:   0%|          | 0/1 [00:00<?, ?it/s, loss=27.5509]Epoch 2 [Val]: 100%|██████████| 1/1 [00:00<00:00,  5.07it/s, loss=27.5509]Epoch 2 [Val]: 100%|██████████| 1/1 [00:00<00:00,  5.07it/s, loss=27.5509]
+
+Epoch 2/2 (2.8s)
+Train - Loss: 2.5846, Acc: 15.62%, Median Error: 4326.5km
+Val   - Loss: 27.5509, Acc: 0.00%, Median Error: 6033.1km
+Val Acc@25km: 0.00%, Acc@200km: 0.00%, Acc@750km: 0.00%
+
+
+Training complete!
+Best model: Epoch 1, Median Error: 3221.2km
